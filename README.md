@@ -48,3 +48,10 @@ TRANSFER 1001->1002 150.00 balance=450.50
 - Checking the balance before changing it, and never letting a transfer leave an account negative.
 - Appending to a file with `ofstream out(LOG_FILE, ios::app)` so the log survives between runs.
 - Formatting money with `ostringstream` and `setprecision(2)` instead of printing raw doubles.
+
+## Interview question
+
+**Why keep money in integer cents instead of a `double`?**
+
+Because a `double` cannot represent 0.10 exactly, and after enough deposits and withdrawals the rounding error shows up in a balance that is off by a cent. Storing cents as an integer makes every addition and subtraction exact, and the only conversion happens when the balance is printed.
+
