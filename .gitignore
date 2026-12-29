@@ -1,4 +1,5 @@
-build/
-a.out
 *.o
 __pycache__/
+a.out
+accounts.txt
+build/
