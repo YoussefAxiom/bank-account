@@ -3,3 +3,12 @@ __pycache__/
 a.out
 accounts.txt
 build/
+
+# local secrets and key files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
